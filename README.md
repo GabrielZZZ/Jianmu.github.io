@@ -17,7 +17,7 @@ R²AF is a reliability-oriented framework for enterprise-report generation that 
 
 The framework utilizes a modular pipeline to separate semantic extraction from mathematical aggregation, ensuring intermediate artifacts are checkable and traceable. The execution is guided by a **ReportSpec**, an abstract contract defining required fields, standard questions, schemas, policies for handling missing values, and template mappings.
 
-![R2AF Framework Details](./assets/fig1_framework.png)
+![R2AF Framework Details](fig1.PNG)
 *Fig. 1: Framework Details outlining the Modular Pipeline, Validation Gates, and Knowledge Base integration.*
 
 ### 1. The Modular Pipeline
@@ -45,7 +45,7 @@ R²AF was validated through a runnable workflow on **Jianmu**, an LLM applicatio
 
 **Input Materials Ingested:** Formal contracts, computing power usage logs (AICC and HPC), maintenance support data, and electricity consumption receipts.
 
-![Operational Workflow on Jianmu](./assets/fig2_workflow_design.png)
+![Operational Workflow on Jianmu](fig2.PNG)
 *Fig. 2: Operational Report Generation Workflow executing on the Jianmu Platform.*
 
 ### Empirical Evaluation
@@ -64,8 +64,8 @@ The R²AF workflow converted a multi-step manual process into a single-action pi
 #### B. Token Optimization and Cost-Effectiveness
 Token usage analysis demonstrated that enterprise reporting workflows under R²AF are highly **input-dominant**. The extraction, structuring, and assembly stages utilize 88-91% of tokens for context interpretation, while the Output Serializer requires a larger output share (27%) to emit the template-ready package.
 
-![Token Usage by Node](./assets/fig6_token_usage.png)
-*Fig. 6: Token usage breakdown by workflow node.*
+![Token Usage by Node](fig6.PNG)
+*Fig. 3: Token usage breakdown by workflow node.*
 
 By decomposing end-to-end reasoning into well-scoped, batchable tasks guided by structured artifacts, R²AF enables small, locally-deployed models to match the accuracy of large commercial APIs. In our evaluation, the locally deployed **Qwen2.5-72B** produced identical report accuracy to **GPT-5.2**.
 
